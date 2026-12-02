@@ -1,0 +1,1 @@
+Build a deterministic Python program that prints one complete classic banana cake recipe of at most 1,000 characters, built on exactly one pound each of flour, butter, sugar, eggs, and very ripe bananas, with every amount in pounds and grams, clear mixing and baking steps with time and temperature, two distinct variations, and three fail-proof tips.
